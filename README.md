@@ -1,5 +1,5 @@
 <!--
-  Profile README for github.com/YOUR_GITHUB_USERNAME (repo: YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME), hiring edition.
+  Profile README for github.com/vincenttettey07-lang (repo: vincenttettey07-lang/vincenttettey07-lang), hiring edition.
   Custom animated cards live in ./assets (dark + light). scripts/update_readme.py refreshes the
   recent_pushes block; never hand-edit it.
 
@@ -9,14 +9,14 @@
 
 <!-- 🌊 Header -->
 <div align="center">
-<img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/main/assets/hero.svg" width="100%" alt="Vincent Tettey. AI / Machine Learning Engineer: LLM tool-calling apps, NLP and predictive models."/>
+<img src="https://raw.githubusercontent.com/vincenttettey07-lang/vincenttettey07-lang/main/assets/hero.svg" width="100%" alt="Vincent Tettey. AI / Machine Learning Engineer: LLM tool-calling apps, NLP and predictive models."/>
 </div>
 
 <!-- 🟢 Open to work -->
 <a href="mailto:vincenttettey07@gmail.com?subject=Role%20for%20Vincent%20Tettey">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/main/assets/open-to-work-dark.svg">
-  <img alt="Open to work: AI and Machine Learning Engineer roles. LLM tool calling, FastAPI, Python, NLP and predictive modelling." src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/main/assets/open-to-work-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vincenttettey07-lang/vincenttettey07-lang/main/assets/open-to-work-dark.svg">
+  <img alt="Open to work: AI and Machine Learning Engineer roles. LLM tool calling, FastAPI, Python, NLP and predictive modelling." src="https://raw.githubusercontent.com/vincenttettey07-lang/vincenttettey07-lang/main/assets/open-to-work-light.svg" width="100%">
 </picture>
 </a>
 
@@ -30,14 +30,14 @@
 <a href="mailto:vincenttettey07@gmail.com?subject=Role%20for%20Vincent%20Tettey"><img src="https://img.shields.io/badge/Hire%20me-3FB950?style=for-the-badge&logo=minutemailer&logoColor=white" alt="Hire me"/></a>
 <a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
 <a href="https://YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-<a href="https://github.com/YOUR_GITHUB_USERNAME?tab=repositories"><img src="https://img.shields.io/badge/Projects-5-8957E5?style=for-the-badge&logo=github&logoColor=white" alt="5 projects"/></a>
+<a href="https://github.com/vincenttettey07-lang?tab=repositories"><img src="https://img.shields.io/badge/Projects-5-8957E5?style=for-the-badge&logo=github&logoColor=white" alt="5 projects"/></a>
 <a href="https://www.kaggle.com/YOUR_KAGGLE"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/></a>
 </p>
 
-<a href="https://github.com/YOUR_GITHUB_USERNAME?tab=repositories">
+<a href="https://github.com/vincenttettey07-lang?tab=repositories">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/main/assets/achievements-dark.svg">
-  <img alt="4 certifications. Top 5 in the Actuarial Science cohort. 270,000+ books in the recommender. 50+ students taught." src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/main/assets/achievements-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vincenttettey07-lang/vincenttettey07-lang/main/assets/achievements-dark.svg">
+  <img alt="4 certifications. Top 5 in the Actuarial Science cohort. 270,000+ books in the recommender. 50+ students taught." src="https://raw.githubusercontent.com/vincenttettey07-lang/vincenttettey07-lang/main/assets/achievements-light.svg" width="100%">
 </picture>
 </a>
 
@@ -70,8 +70,8 @@
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/main/assets/divider-dark.svg">
-  <img alt="" src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/main/assets/divider-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vincenttettey07-lang/vincenttettey07-lang/main/assets/divider-dark.svg">
+  <img alt="" src="https://raw.githubusercontent.com/vincenttettey07-lang/vincenttettey07-lang/main/assets/divider-light.svg" width="100%">
 </picture>
 
 <h2 align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Symbols/Check%20Mark%20Button.png" width="34" alt=""/> Proof of work: shipped projects</h2>
@@ -85,13 +85,13 @@
 
 | Project | Links | Why it mattered |
 |:--|:--|:--|
-| **AI-Powered QMS Copilot** (Jul 2026) | [GitHub](https://github.com/YOUR_GITHUB_USERNAME/YOUR_QMS_REPO) · Demo Video · Architecture Walkthrough | classifies grievances, runs root-cause analysis and triggers compliance actions through LLM tool calling; Redux state keeps streaming responses smooth |
-| **Book Recommendation Engine** (Mar 2026) | [GitHub](https://github.com/YOUR_GITHUB_USERNAME/YOUR_BOOK_REPO) · Live Web App | content-based TF-IDF recommender over 270,000+ book records with a SQLite3 backend for faster retrieval |
-| **Senior Citizen Age Prediction Pipeline** (May 2026) | [GitHub](https://github.com/YOUR_GITHUB_USERNAME/YOUR_NHANES_REPO) | 9 phases on CDC NHANES data, 7 to 20 predictors, ROC-AUC 0.957 and F1 0.891 |
-| **Customer Segmentation App** | [GitHub](https://github.com/YOUR_GITHUB_USERNAME/YOUR_SEGMENTATION_REPO) · Live Web App | interactive segmentation app deployed with Python and Streamlit |
-| **PySimverse Drone Navigation & Sim2Real Logic** (Feb 2026) | [GitHub](https://github.com/YOUR_GITHUB_USERNAME/YOUR_DRONE_REPO) | autonomous flight logic across 5 missions with real-time vision-based body tracking and gesture control |
+| **AI-Powered QMS Copilot** (Jul 2026) | [GitHub](https://github.com/vincenttettey07-lang/YOUR_QMS_REPO) · Demo Video · Architecture Walkthrough | classifies grievances, runs root-cause analysis and triggers compliance actions through LLM tool calling; Redux state keeps streaming responses smooth |
+| **Book Recommendation Engine** (Mar 2026) | [GitHub](https://github.com/vincenttettey07-lang/YOUR_BOOK_REPO) · Live Web App | content-based TF-IDF recommender over 270,000+ book records with a SQLite3 backend for faster retrieval |
+| **Senior Citizen Age Prediction Pipeline** (May 2026) | [GitHub](https://github.com/vincenttettey07-lang/YOUR_NHANES_REPO) | 9 phases on CDC NHANES data, 7 to 20 predictors, ROC-AUC 0.957 and F1 0.891 |
+| **Customer Segmentation App** | [GitHub](https://github.com/vincenttettey07-lang/YOUR_SEGMENTATION_REPO) · Live Web App | interactive segmentation app deployed with Python and Streamlit |
+| **PySimverse Drone Navigation & Sim2Real Logic** (Feb 2026) | [GitHub](https://github.com/vincenttettey07-lang/YOUR_DRONE_REPO) | autonomous flight logic across 5 missions with real-time vision-based body tracking and gesture control |
 
-<p align="center"><a href="https://github.com/YOUR_GITHUB_USERNAME?tab=repositories">All repositories</a> · <a href="https://github.com/YOUR_GITHUB_USERNAME?tab=stars">Starred</a></p>
+<p align="center"><a href="https://github.com/vincenttettey07-lang?tab=repositories">All repositories</a> · <a href="https://github.com/vincenttettey07-lang?tab=stars">Starred</a></p>
 
 <h3 align="center">Experience & leadership</h3>
 
@@ -104,8 +104,8 @@
 | **Academic Excellence Award** | KNUST | BSc. Actuarial Science | ranked Top 5 student in the academic cohort |
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/main/assets/divider-dark.svg">
-  <img alt="" src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/main/assets/divider-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vincenttettey07-lang/vincenttettey07-lang/main/assets/divider-dark.svg">
+  <img alt="" src="https://raw.githubusercontent.com/vincenttettey07-lang/vincenttettey07-lang/main/assets/divider-light.svg" width="100%">
 </picture>
 
 <table align="center" width="100%">
@@ -126,8 +126,8 @@ I build **end-to-end AI systems**, and I keep asking one question: **how do I ma
 <td width="45%" align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/main/assets/voice-orb-dark.svg">
-  <img alt="Animated AI orb: parsing and responding" src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/main/assets/voice-orb-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vincenttettey07-lang/vincenttettey07-lang/main/assets/voice-orb-dark.svg">
+  <img alt="Animated AI orb: parsing and responding" src="https://raw.githubusercontent.com/vincenttettey07-lang/vincenttettey07-lang/main/assets/voice-orb-light.svg" width="100%">
 </picture>
 
 </td>
@@ -137,13 +137,13 @@ I build **end-to-end AI systems**, and I keep asking one question: **how do I ma
 <h2 align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Robot.png" width="34" alt=""/> How my QMS Copilot works</h2>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/main/assets/architecture-dark.svg">
-  <img alt="Architecture of the QMS Copilot: user in a React and Redux Toolkit frontend with streaming responses; async FastAPI microservices; LLM tool calling that parses feedback and triggers QMS compliance actions; Docker deployment." src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/main/assets/architecture-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vincenttettey07-lang/vincenttettey07-lang/main/assets/architecture-dark.svg">
+  <img alt="Architecture of the QMS Copilot: user in a React and Redux Toolkit frontend with streaming responses; async FastAPI microservices; LLM tool calling that parses feedback and triggers QMS compliance actions; Docker deployment." src="https://raw.githubusercontent.com/vincenttettey07-lang/vincenttettey07-lang/main/assets/architecture-light.svg" width="100%">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/main/assets/divider-dark.svg">
-  <img alt="" src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/main/assets/divider-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vincenttettey07-lang/vincenttettey07-lang/main/assets/divider-dark.svg">
+  <img alt="" src="https://raw.githubusercontent.com/vincenttettey07-lang/vincenttettey07-lang/main/assets/divider-light.svg" width="100%">
 </picture>
 
 <h2 align="center">📜 Certifications</h2>
@@ -156,8 +156,8 @@ I build **end-to-end AI systems**, and I keep asking one question: **how do I ma
 | 🐍 | Python for Data Science (2025) | 3IXL | Python for data analysis |
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/main/assets/divider-dark.svg">
-  <img alt="" src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/main/assets/divider-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vincenttettey07-lang/vincenttettey07-lang/main/assets/divider-dark.svg">
+  <img alt="" src="https://raw.githubusercontent.com/vincenttettey07-lang/vincenttettey07-lang/main/assets/divider-light.svg" width="100%">
 </picture>
 
 <div align="center">
@@ -186,8 +186,8 @@ I build **end-to-end AI systems**, and I keep asking one question: **how do I ma
 </div>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/main/assets/divider-dark.svg">
-  <img alt="" src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/main/assets/divider-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vincenttettey07-lang/vincenttettey07-lang/main/assets/divider-dark.svg">
+  <img alt="" src="https://raw.githubusercontent.com/vincenttettey07-lang/vincenttettey07-lang/main/assets/divider-light.svg" width="100%">
 </picture>
 
 <table align="center" width="100%">
@@ -207,8 +207,8 @@ _Updates automatically every day from my public repos._
 <h3>🖥️ vincent@ai-lab</h3>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/main/assets/neofetch-dark.svg">
-  <img alt="vincent@ai-lab: AI / ML Engineer in Kumasi, Ghana; BSc. Actuarial Science at KNUST; Python, FastAPI, Rust, React, Docker." src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/main/assets/neofetch-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vincenttettey07-lang/vincenttettey07-lang/main/assets/neofetch-dark.svg">
+  <img alt="vincent@ai-lab: AI / ML Engineer in Kumasi, Ghana; BSc. Actuarial Science at KNUST; Python, FastAPI, Rust, React, Docker." src="https://raw.githubusercontent.com/vincenttettey07-lang/vincenttettey07-lang/main/assets/neofetch-light.svg" width="100%">
 </picture>
 
 </td>
@@ -223,8 +223,8 @@ _Updates automatically every day from my public repos._
 </picture>
 <br><br>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-snake-dark.svg">
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-snake.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vincenttettey07-lang/vincenttettey07-lang/output/github-snake-dark.svg">
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/vincenttettey07-lang/vincenttettey07-lang/output/github-snake.svg" width="100%">
 </picture>
 </div>
 
