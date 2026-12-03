@@ -339,6 +339,112 @@ _Updates automatically every day from my public repos._
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3fb950,45:0e4429,100:0d1117&height=110&section=footer" width="100%"/>
 <p><b>Building AI for your users? <a href="mailto:vincenttettey07@gmail.com?subject=Role%20for%20Vincent%20Tettey">Let's talk.</a></b></p>
 </div>
+g" src="https://raw.githubusercontent.com/vincenttettey07-lang/vincenttettey07-lang/main/voice-orb-light.svg" width="100%">
+</picture>
+
+</td>
+</tr>
+</table>
+
+<h2 align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Robot.png" width="34" alt=""/> How my QMS Copilot works</h2>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vincenttettey07-lang/vincenttettey07-lang/main/architecture-dark.svg">
+  <img alt="Architecture of the QMS Copilot: user in a React and Redux Toolkit frontend with streaming responses; async FastAPI microservices; LLM tool calling that parses feedback and triggers QMS compliance actions; Docker deployment." src="https://raw.githubusercontent.com/vincenttettey07-lang/vincenttettey07-lang/main/architecture-light.svg" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vincenttettey07-lang/vincenttettey07-lang/main/divider-dark.svg">
+  <img alt="" src="https://raw.githubusercontent.com/vincenttettey07-lang/vincenttettey07-lang/main/divider-light.svg" width="100%">
+</picture>
+
+<h2 align="center">📜 Certifications</h2>
+
+| | Certification | Issuer | What it covers |
+|:-:|:--|:--|:--|
+| ☁️ | AWS for Data Science (2026) | Simplilearn | running data science workloads on AWS |
+| 🗄️ | Intro to BigQuery / SQL (2026) | Kaggle | SQL analytics on BigQuery |
+| 🎯 | Predictive Modelling (2026) | IBM | building and evaluating predictive models |
+| 🐍 | Python for Data Science (2025) | 3IXL | Python for data analysis |
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vincenttettey07-lang/vincenttettey07-lang/main/divider-dark.svg">
+  <img alt="" src="https://raw.githubusercontent.com/vincenttettey07-lang/vincenttettey07-lang/main/divider-light.svg" width="100%">
+</picture>
+
+<div align="center">
+<h2><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Fire.png" width="34" alt=""/> Toolbelt</h2>
+
+<p><b>🤖 AI apps</b></p>
+<img src="https://img.shields.io/badge/LLM%20Tool%20Calling-1F1F1F?style=for-the-badge" alt="LLM Tool Calling"/>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
+<img src="https://img.shields.io/badge/Redux%20Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white" alt="Redux Toolkit"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
+
+<p><b>🧠 ML &amp; NLP</b></p>
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch"/>
+<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow"/>
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn"/>
+<img src="https://img.shields.io/badge/XGBoost-0B0B0B?style=for-the-badge" alt="XGBoost"/>
+<img src="https://img.shields.io/badge/Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Transformers"/>
+<img src="https://img.shields.io/badge/BigQuery-4285F4?style=for-the-badge&logo=googlebigquery&logoColor=white" alt="BigQuery"/>
+
+<p><b>⚙️ Engineering</b></p>
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=python,ts,js,rust,r,bash,matlab,docker&perline=8" /></a>
+<br><br>
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=githubactions,git,postgres,sqlite,react,redux,fastapi,aws&perline=8" /></a>
+</div>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vincenttettey07-lang/vincenttettey07-lang/main/divider-dark.svg">
+  <img alt="" src="https://raw.githubusercontent.com/vincenttettey07-lang/vincenttettey07-lang/main/divider-light.svg" width="100%">
+</picture>
+
+<table align="center" width="100%">
+<tr>
+<td width="50%" valign="top">
+
+<h3>🕒 Recently pushed</h3>
+<!-- recent_pushes starts -->
+
+_Updates automatically every day from my public repos._
+
+<!-- recent_pushes ends -->
+
+</td>
+<td width="50%" valign="top">
+
+<h3>🖥️ vincent@ai-lab</h3>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vincenttettey07-lang/vincenttettey07-lang/main/neofetch-dark.svg">
+  <img alt="vincent@ai-lab: AI / ML Engineer in Kumasi, Ghana; BSc. Actuarial Science at KNUST; Python, FastAPI, Rust, React, Docker." src="https://raw.githubusercontent.com/vincenttettey07-lang/vincenttettey07-lang/main/neofetch-light.svg" width="100%">
+</picture>
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+<h2><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/High%20Voltage.png" width="34" alt=""/> GitHub activity</h2>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=your_github_username&hide_border=true&background=00000000&ring=3FB950&fire=3FB950&currStreakLabel=3FB950&currStreakNum=E6EDF3&sideNums=E6EDF3&sideLabels=8B949E&dates=8B949E&stroke=30363D">
+  <img alt="GitHub streak" src="https://streak-stats.demolab.com/?user=your_github_username&hide_border=true&background=00000000&ring=1A7F37&fire=1A7F37&currStreakLabel=1A7F37&currStreakNum=1F2328&sideNums=1F2328&sideLabels=57606A&dates=57606A&stroke=D0D7DE">
+</picture>
+<br><br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vincenttettey07-lang/vincenttettey07-lang/output/github-snake-dark.svg">
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/vincenttettey07-lang/vincenttettey07-lang/output/github-snake.svg" width="100%">
+</picture>
+</div>
+
+<!-- 🌊 Footer -->
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3fb950,45:0e4429,100:0d1117&height=110&section=footer" width="100%"/>
+<p><b>Building AI for your users? <a href="mailto:vincenttettey07@gmail.com?subject=Role%20for%20Vincent%20Tettey">Let's talk.</a></b></p>
+</div>
 oice-orb-dark.svg">
   <img alt="Animated AI orb: parsing and responding" src="https://raw.githubusercontent.com/vincenttettey07-lang/vincenttettey07-lang/main/assets/voice-orb-light.svg" width="100%">
 </picture>
